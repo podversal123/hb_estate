@@ -1,0 +1,5 @@
+﻿.playwright-mcp/
+.git_nested_backup/
+node_modules
+.next
+.env*
